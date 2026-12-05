@@ -21,10 +21,10 @@ Grocer is one of them, which got me into the Swiggy Builder Club.<br/>
 
 ## Selected Work
 
-- **[Beam](https://beamm.vercel.app/)** (`TypeScript`, `Electron`, `Vite`) · A small pill above your Windows 11 taskbar for music, files, timers, and your calendar. It works offline, with no account.
-- **[Grocer](https://grocerr.vercel.app/)** (`Python`, `FastAPI`, `Swiggy Instamart MCP`) · Send Grocer your grocery list on WhatsApp. It checks live Instamart stock, suggests swaps for anything missing, and waits for your tap before ordering.
-- **[Git for Prompts](https://gitforprompts.vercel.app/)** (`Next.js`, `TypeScript`, `Drizzle`) · Save every version of an AI prompt, compare changes, and test old versions offline from your terminal.
-- **[Outpost](https://github.com/kwakhare5/Outpost)** (`Python`, `FastAPI`, `LangGraph`) · A planning tool for stores that deliver groceries in minutes. It spots likely stockouts and suggests stock moves or reorders. A person approves each one.
+- **[Beam](https://beamm.vercel.app/)** (`TypeScript`, `Electron`, `Vite`) · A small pill above the Windows 11 taskbar for music, quick file drops, timers, and my calendar.
+- **[Grocer](https://grocerr.vercel.app/)** (`Python`, `FastAPI`, `Swiggy Instamart MCP`) · Text Grocer your grocery list on WhatsApp and it builds your Instamart cart after checking live stock.
+- **[Git for Prompts](https://gitforprompts.vercel.app/)** (`Next.js`, `TypeScript`, `Drizzle`) · Save every prompt edit, diff what changed, and run evals offline from your terminal.
+- **[Outpost](https://github.com/kwakhare5/Outpost)** (`Python`, `FastAPI`, `LangGraph`) · A restock and transfer planner for fast-delivery grocery stores that spots likely stockouts early.
 
 ---
 
