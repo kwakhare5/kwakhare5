@@ -6,7 +6,8 @@
 
 # Karan Wakhare
 
-<p>i build AI agents and full-stack apps with Python and TypeScript. Grocer is one of them, which got me into the Swiggy Builder Club.<br/>
+<p>i build AI agents and full-stack apps with Python and TypeScript.<br/>
+Grocer is one of them, which got me into the Swiggy Builder Club.<br/>
 <sub>kwakhare5 &nbsp;·&nbsp; AI Engineer &amp; Full Stack Developer</sub></p>
 
 <a href="https://karan30.vercel.app"><img src="./me.webp" width="16" height="16" align="absmiddle" alt="Portfolio" /> Portfolio</a> &nbsp;•&nbsp;
