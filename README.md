@@ -1,6 +1,6 @@
 <div align="center">
 
-### Karan Wakhare
+## Karan Wakhare
 
 <p>I build things I wish existed. <a href="https://grocerr.vercel.app/">Grocer</a> is one of them, which got me into the <a href="https://mcp.swiggy.com/builders/">Swiggy Builder Club</a>.</p>
 
