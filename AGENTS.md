@@ -17,6 +17,7 @@ Global rules: read C:\Users\kwakh\.agents\AGENTS.md first. This file adds projec
 - Environment variable names: None
 
 ## 3. Project rules
+- Copy style: Simple, YC-style copy everywhere (all pages, whole project): use short, plain sentences and limited words so any visitor understands it in seconds. No unnecessary jargon, model names, internal flags, or dense technical terms unless essential.
 - Strict types: N/A (Markdown / Actions only).
 - Never commit secrets, passwords or API keys. Keep them in an untracked `.env` or environment variables.
 - Invariants and gotchas: Shelved since August 2026; do not add unnecessary build tools or scripts.
