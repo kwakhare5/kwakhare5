@@ -2,7 +2,7 @@
 
 # Karan Wakhare
 
-<p>I build things I wish existed. <a href="https://grocerr.vercel.app/">Grocer</a> is one of them, which got me into the <a href="https://mcp.swiggy.com/builders/">Swiggy Builder Club</a>.</p>
+<p>i build things i wish existed. mostly AI that does the boring stuff so i don't have to, like <a href="https://grocerr.vercel.app/">Grocer</a>, which got me into the <a href="https://mcp.swiggy.com/builders/">Swiggy Builder Club</a>.</p>
 
 <a href="https://karan30.vercel.app"><img src="./me.webp" width="16" height="16" align="absmiddle" alt="Portfolio" /> Portfolio</a> &nbsp;•&nbsp;
 <a href="https://x.com/kwakhare5"><img src="./x.svg" width="16" height="16" align="absmiddle" alt="X" /> X</a> &nbsp;•&nbsp;
