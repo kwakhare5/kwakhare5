@@ -23,7 +23,7 @@ Global rules: read C:\Users\kwakh\.agents\AGENTS.md first. This file adds projec
 - Invariants and gotchas: Shelved since August 2026; do not add unnecessary build tools or scripts.
 
 ## 4. UI rules (only for projects with a UI)
-- Shelved project. No UI skill loaded. (If unshelved, check `C:\Users\kwakh\.agents\docs\SKILL-CATALOG.md`.) No frontend framework.
+- Shelved project. No UI skill loaded. (If unshelved, check `C:\Users\kwakh\.agents\docs\skill-index.md`.) No frontend framework.
 
 ## 5. Surfaces and verification
 - Surfaces: GitHub Profile README (`README.md`).
